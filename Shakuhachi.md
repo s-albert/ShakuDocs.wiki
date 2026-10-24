@@ -4,7 +4,7 @@ This wiki is the end-to-end user guide for **Shakuhachi** (notation editor + seq
 
 ## Start here
 
-- [Quickstart](User-Guide)
+- [Quickstart](User-Guide) - User Guide
 - [Installation and Setup](Installation-and-Setup) - Requirements and first launch
 - [End-to-End Workflow](End-to-End-Workflow) - Create, edit, play, and export a piece
 
