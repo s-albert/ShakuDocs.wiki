@@ -5,7 +5,7 @@
 The main window contains:
 
 - **Top toolbar** (file/edit/play shortcuts)
-- **Notes toolbar** (notation symbols)
+- **Notes toolbar** (notation symbols) - Press Alt to hear the notes - Press Ctrl to show the kexboard shortcuts
 - **Virtual shakuhachi panel** (optional)
 - **Score panel** (main editing canvas)
 - **Status bar** (track, notation, tempo, position, page)
