@@ -1,4 +1,4 @@
-# Shakuhachi User Guide
+# User Guide
 
 This wiki is the end-to-end user guide for **Shakuhachi** (notation editor + sequencer).
 
