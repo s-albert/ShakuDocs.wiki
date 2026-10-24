@@ -1,4 +1,4 @@
-# Shakuhachi Feature Reference
+# Shakuhachi Reference
 
 Use this page as a quick reference, then open linked pages for full walkthroughs.
 
