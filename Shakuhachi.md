@@ -15,7 +15,3 @@ This wiki is the end-to-end user guide for **Shakuhachi** (notation editor + seq
 - [Tracks, Layout, and Piece Settings](Tracks-Layout-and-Piece-Settings)
 - [Preferences and Customization](Preferences-and-Customization)
 
-## Legacy pages
-
-- [Shakuhachi](Shakuhachi)
-- [Shakuhachi doc](Shakuhachi-doc)
