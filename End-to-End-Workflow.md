@@ -1,4 +1,4 @@
-# End-to-End Workflow
+# Walktrough
 
 This is the recommended full workflow from blank score to exported MIDI.
 
