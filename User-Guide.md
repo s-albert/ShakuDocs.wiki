@@ -1,4 +1,4 @@
-# Walktrough
+# Quickstart
 
 This guide covers full end-to-end usage of the Shakuhachi desktop app.
 
