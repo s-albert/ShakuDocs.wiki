@@ -1,6 +1,4 @@
-# Preferences (DialogPrefs)
-
-The **Preferences** dialog lets you customize the appearance, notation rules, playback characteristics, metronome, and general behavior of Shakuhachi Assistant.
+The **options** dialog lets you customize the appearance, notation rules, playback characteristics, metronome, and general behavior of Shakuhachi Assistant.
 
 ## General
 
