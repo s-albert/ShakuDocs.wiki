@@ -10,3 +10,4 @@
 * [Userinterface](https://github.com/s-albert/ShakuDocs/wiki/Userinterface)
 > * [Options Dialog](https://github.com/s-albert/ShakuDocs/wiki/Options-Dialog)
 > * [Track Dialog](https://github.com/s-albert/ShakuDocs/wiki/Track-Dialog)
+> * [Song Dialog](https://github.com/s-albert/ShakuDocs/wiki/Song-Dialog)
