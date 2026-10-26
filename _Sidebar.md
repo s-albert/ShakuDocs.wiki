@@ -8,4 +8,4 @@
 * [Tracks Layout and Piece Settings](https://github.com/s-albert/ShakuDocs/wiki/Tracks-Layout-and-Piece-Settings)
 * [User Guide](https://github.com/s-albert/ShakuDocs/wiki/User-Guide)
 * [Userinterface](https://github.com/s-albert/ShakuDocs/wiki/Userinterface)
-> * [Options Dialog Help](https://github.com/s-albert/ShakuDocs/wiki/Options-Dialog-Help)
+> * [Options Dialog](https://github.com/s-albert/ShakuDocs/wiki/Options-Dialog-Help)
