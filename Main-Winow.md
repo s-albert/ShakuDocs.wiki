@@ -1,6 +1,3 @@
-
-# Main Window (MainForm)
-
 The **Main Window** is the central workspace of **Shakuhachi Assistant**, a shakuhachi notation editor and sequencer.
 
 It provides the tools needed to create, edit, play, print, and manage Shakuhachi Songs. The application supports musical notation, multiple tracks, MIDI playback, and shakuhachi-specific articulations.
