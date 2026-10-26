@@ -9,4 +9,4 @@
 * [User Guide](https://github.com/s-albert/ShakuDocs/wiki/User-Guide)
 * [Userinterface](https://github.com/s-albert/ShakuDocs/wiki/Userinterface)
 > * [Options Dialog](https://github.com/s-albert/ShakuDocs/wiki/Options-Dialog)
-> * [Track Dialog](https://github.com/s-albert/ShakuDocs/wiki/Options-Track)
+> * [Track Dialog](https://github.com/s-albert/ShakuDocs/wiki/Track-Dialog)
