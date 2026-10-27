@@ -7,7 +7,7 @@
 > * [Playback Tempo and MIDI](https://github.com/s-albert/ShakuDocs/wiki/Playback-Tempo-and-MIDI)
 > * [Preferences and Customization](https://github.com/s-albert/ShakuDocs/wiki/Preferences-and-Customization)
 > * [Tracks Layout and Piece Settings](https://github.com/s-albert/ShakuDocs/wiki/Tracks-Layout-and-Piece-Settings)
-* [Main Window](https://github.com/s-albert/ShakuDocs/wiki/Main-Winow)
+* [Main Window](https://github.com/s-albert/ShakuDocs/wiki/Main-Window)
 > * [Options Dialog](https://github.com/s-albert/ShakuDocs/wiki/Options-Dialog)
 > * [Track Dialog](https://github.com/s-albert/ShakuDocs/wiki/Track-Dialog)
 > * [Song Dialog](https://github.com/s-albert/ShakuDocs/wiki/Song-Dialog)
