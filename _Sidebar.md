@@ -12,3 +12,4 @@
 > * [Track Dialog](https://github.com/s-albert/ShakuDocs/wiki/Track-Dialog)
 > * [Song Dialog](https://github.com/s-albert/ShakuDocs/wiki/Song-Dialog)
 > * [Favorites Dialog](https://github.com/s-albert/ShakuDocs/wiki/Favorites-Dialog)
+> * [Favorite Dialog](https://github.com/s-albert/ShakuDocs/wiki/Favorite-Dialog)
