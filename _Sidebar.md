@@ -1,6 +1,6 @@
 * [Shakuhachi](https://github.com/s-albert/ShakuDocs/wiki/Shakuhachi)
 > * [What is a shakuhachi?](https://github.com/s-albert/ShakuDocs/wiki/What-is-a-shakuhachi%3F)
-> * [Kinko and Tozan Notation?](https://github.com/s-albert/ShakuDocs/wiki/Kinko-and-Tozan-Notation)
+> * [Kinko and Tozan Notation](https://github.com/s-albert/ShakuDocs/wiki/Kinko-and-Tozan-Notation)
 > * [Installation and Setup](https://github.com/s-albert/ShakuDocs/wiki/Installation-and-Setup)
 > * [Features](https://github.com/s-albert/ShakuDocs/wiki/Features)
 * [User Guide](https://github.com/s-albert/ShakuDocs/wiki/User-Guide)
