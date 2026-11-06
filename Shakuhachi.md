@@ -3,7 +3,8 @@
 This is the end-to-end user guide for **Shakuhachi**, a notation editor and sequencer software.
 
 * [What is a Shakuhachi?](https://github.com/s-albert/ShakuDocs/wiki/What-is-a-shakuhachi%3F)
-* [Kinko and Tozan Notation?](https://github.com/s-albert/ShakuDocs/wiki/Kinko-and-Tozan-Notation)
+* [Kinko and Tozan Notation](https://github.com/s-albert/ShakuDocs/wiki/Kinko-and-Tozan-Notation)
+* [Glossary](https://github.com/s-albert/ShakuDocs/wiki/Glossary)
 
 ## Start here
 
