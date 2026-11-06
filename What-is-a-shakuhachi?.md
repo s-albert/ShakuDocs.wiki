@@ -1,0 +1,5 @@
+A shakuhachi is a traditional Japanese end-blown bamboo flute. It is usually made from the root end of a bamboo plant and has five finger holes—four on the front and one on the back.
+The instrument is typically about 1.8 shaku long, or roughly 54 cm, which gives it its name: shaku refers to a traditional Japanese unit of length, and hachi means “eight.” Its sound is airy, breathy, and highly expressive, allowing subtle changes in pitch and tone through breath control, fingering, and head movement.
+Shakuhachi music is strongly associated with Zen Buddhist monks, particularly the komusō, who played it as a form of meditation called suizen, or “blowing meditation.” Today, it is also used in traditional Japanese music, film scores, contemporary compositions, and world music.
+
+![Shakuhachis](https://shakuhachi.azurewebsites.net/img/shakus.jpg)
