@@ -1,6 +1,7 @@
 # User Guide
 
 This is the end-to-end user guide for **Shakuhachi**, a notation editor and sequencer software.
+
 [What is a shakuhachi?](https://github.com/s-albert/ShakuDocs/wiki/What-is-a-shakuhachi%3F)
 
 ## Start here
