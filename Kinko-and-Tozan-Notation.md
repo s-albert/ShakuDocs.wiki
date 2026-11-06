@@ -1,6 +1,3 @@
-
-# Shakuhachi Notation: Kinko and Tozan
-
 ## 1. Introduction
 
 **Kinko (琴古流)** and **Tozan (都山流)** are two major schools of shakuhachi music.
